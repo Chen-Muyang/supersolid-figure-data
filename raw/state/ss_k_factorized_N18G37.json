@@ -1,0 +1,32 @@
+{
+  "parameters": {
+    "rs": 20.0,
+    "lbd": 1.5,
+    "nu": 0.79,
+    "mesh": 18,
+    "npw": 37,
+    "gate_a0": 400.0,
+    "bilayer": true,
+    "distance_a": 0.365,
+    "mass_h_over_e": 0.5,
+    "exchange_zero": false,
+    "exchange_backend": "fft",
+    "gate_geometry": "factorized",
+    "pair_qx": 2.474374567345208,
+    "pair_qy": 0.0,
+    "pair_split": 0.5,
+    "exchange_quadrature": "hex_cell",
+    "quadrature_order": 6
+  },
+  "sector": "free",
+  "seed": "reference_K",
+  "converged": true,
+  "energy_Ry_per_pair": -0.17241733351725408,
+  "residual": 1.9429259025905594e-08,
+  "tolerance": 2e-08,
+  "number_e": 0.7900000000009331,
+  "number_h": 0.7900000000009331,
+  "coherence_C": 0.5346678471077575,
+  "cdw_e": 0.4968102452356553,
+  "cdw_h": 0.3876038460417613
+}

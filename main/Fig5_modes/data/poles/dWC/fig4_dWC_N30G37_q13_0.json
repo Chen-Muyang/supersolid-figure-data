@@ -1,0 +1,85 @@
+{
+  "hf_id": "fig4_dWC_N30G37",
+  "parameters": {
+    "rs": 20.0,
+    "lbd": 1.5,
+    "nu": 1.0,
+    "mesh": 30,
+    "npw": 37,
+    "gate_a0": 400.0,
+    "bilayer": true,
+    "distance_a": 0.5,
+    "mass_h_over_e": 0.5,
+    "exchange_zero": false,
+    "exchange_backend": "fft",
+    "gate_geometry": "factorized",
+    "pair_qx": 0.0,
+    "pair_qy": 0.0,
+    "pair_split": 0.5,
+    "exchange_quadrature": "hex_cell",
+    "quadrature_order": 6
+  },
+  "q_index": [
+    13,
+    0
+  ],
+  "q": [
+    1.429526944028648,
+    -0.825337765948763
+  ],
+  "full_transition_dimension": 2464200,
+  "frequencies_real_Ry": [
+    -0.0219202833356522,
+    -0.02006855793522388,
+    -0.011662869553677287,
+    -0.005046727133763731,
+    0.005046727210522339,
+    0.011662869453992135,
+    0.020068550541492855,
+    0.02192028947524913
+  ],
+  "frequencies_imag_Ry": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "liouvillian_residuals_Ry": [
+    8.044400300037101e-10,
+    5.363832325622987e-11,
+    7.241635025349909e-14,
+    2.4856872031958297e-14,
+    2.5105424038858686e-14,
+    7.294015884308102e-14,
+    2.1396404740872975e-11,
+    2.8103808637470784e-10
+  ],
+  "metric_norms": [
+    -0.9998038857852498,
+    -0.9932439982189325,
+    -0.8517966322514634,
+    -0.4814738783934597,
+    0.48147388019675413,
+    0.8517966299594593,
+    0.9932439783946687,
+    0.9998038883489759
+  ],
+  "min_hessian_Ry": 0.0012985223332844659,
+  "deflation_hessian_residual_max_Ry": 7.049794899805662e-14,
+  "inverse_actions": 33,
+  "cg_iterations_max": 28,
+  "cg_iterations_mean": 27.272727272727273,
+  "inverse_residual_max": 2.9242795756728404e-11,
+  "matvecs": 1330,
+  "seconds": 6109.447383595165,
+  "converged": true,
+  "interpretation": "Lowest absolute-frequency modes of the full signed-transition TDHFB operator; no transition cutoff.",
+  "metric_orthogonality_error": 2.414366656820241e-11,
+  "deflation_orthogonality_before": 4.774539431742388e-10,
+  "deflation_orthogonality_after": 5.88418203051333e-15,
+  "deflation_qr_min_relative_singular_value": 0.999999999522546
+}

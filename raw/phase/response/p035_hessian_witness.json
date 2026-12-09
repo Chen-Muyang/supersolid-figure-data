@@ -1,0 +1,19 @@
+{
+  "point": "ss_p035",
+  "q": [
+    3,
+    0
+  ],
+  "min_scaled_hessian": -0.0007237938839090262,
+  "residual_scaled": 8.050631772835863e-11,
+  "rayleigh_mRy": -0.21594465037540328,
+  "negative_witness": true,
+  "positive_resolved": false,
+  "projected_rank": 0,
+  "ward_residual_Ry": {},
+  "generator_norms": {},
+  "ward_singular_values": [],
+  "dimension": 887112,
+  "matvecs": 73,
+  "job": "58434376"
+}
