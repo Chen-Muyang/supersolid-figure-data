@@ -12,4 +12,4 @@ The screened calculations use D/a = 20 and rₛᵉ = 20. Their momentum-dependen
 | `response/p035_hessian_witness.json` | Signed Rayleigh quotient and convergence residual for the screened negative direction at mesh index (3,0) used in Fig. S1(a). |
 | `convergence/S8d_native_energies.csv` | Five SS–dWC energy pairs for the mesh and basis convergence comparison in Fig. S8(d). |
 
-`observables.py` evaluates the phase rankings, slope fits and zero crossings directly from these tables. The earlier symmetric-gate data used for the approved Fig. S1 panels are identified in that figure’s directory.
+`observables.py` evaluates the phase rankings, slope fits and zero crossings directly from these tables. The Fig. S1 directory contains the screened coherence, stiffness, Hessian classifications and branch energies at the manuscript's displayed fillings. The p035 files above provide the underlying twist energies and signed Hessian witness for that cell.

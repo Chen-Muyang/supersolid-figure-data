@@ -24,7 +24,7 @@ XL = (.09, 2.15)
 rows = []
 for r in csv.DictReader(open(DATA/'phase_diagram_points.csv')):
     rows.append(dict(parameters=dict(lbd=float(r['lambda']), mass_h_over_e=float(r['mh_over_me']), distance_a=float(r['d_over_a'])),
-                     phase=r['phase'], figure_class=r['figure_class'], coherence_C2=float(r['coherence_C2'])))
+                     figure_class=r['figure_class'], coherence_C2=float(r['coherence_C2'])))
 assert len(rows) == 287
 pkey = lambda p: (round(p['mass_h_over_e'], 6), round(p['lbd'], 6), round(p['distance_a'], 6))
 PD1 = {pkey(r['parameters']): r['figure_class'] for r in rows}   # drawn class of every computed point
@@ -62,15 +62,12 @@ def draw_cut(fig, ax, cut, letter, color=None, labels=False, dots=False, hatch=N
         ye = _edges_lin([r['parameters'][yf] for r in col], *yl)
         for j, r in enumerate(col):
             k_ = pkey(r['parameters'])
-            cells.append((xe[ix], xe[ix+1], ye[j], ye[j+1], PD1.get(k_, r['phase']), k_, x, r['parameters'][yf]))
+            cells.append((xe[ix], xe[ix+1], ye[j], ye[j+1], PD1[k_], k_, x, r['parameters'][yf]))
     for x0, x1, y0, y1, ph, k_, *_ in cells:
         fc = color(ph, k_) if color else FILL[ph]
         ax.add_patch(Rectangle((x0, y0), x1-x0, y1-y0, fc=fc, ec=fc, lw=.35, zorder=0))
         if hatch and hatch(ph, k_):
-            # The approved p035 hatch is layered directly over its own cell.
-            # Neighboring cell borders retain their original paint order.
-            level = 0 if k_ == (0.1, 1.5, 0.1) else 1
-            ax.add_patch(Rectangle((x0, y0), x1-x0, y1-y0, fc='none', ec='k', lw=0, hatch='//////', zorder=level))
+            ax.add_patch(Rectangle((x0, y0), x1-x0, y1-y0, fc='none', ec='k', lw=0, hatch='////', zorder=1))
     segs = []
     for i in range(len(cells)):
         xa0, xa1, ya0, ya1, pa = cells[i][:5]
